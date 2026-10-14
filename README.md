@@ -1,349 +1,119 @@
-
-<!-- ============================================== -->
+<!-- ============================= -->
 <!-- FIORELLA ARAGÓN -->
-<!-- GitHub Profile -->
-<!-- ============================================== -->
-
-
-<!-- ================= WELCOME ================= -->
+<!-- GITHUB PROFILE -->
+<!-- ============================= -->
 
 <div align="center">
 
+<!-- Snoopy GIF -->
 <img
 src="./IMG_0540.gif"
-width="300"
+width="380"
 alt="Snoopy dancing"
 />
 
 <br/>
 <br/>
 
-<img
-src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=30&duration=3000&pause=1000&color=9163D6&center=true&vCenter=true&width=650&height=65&lines=Hi%2C+I'm+Fiorella+Arag%C3%B3n!+%E2%9C%A8;Welcome+to+my+GitHub!+%F0%9F%92%BB;A+little+bit+of+code+and+creativity"
-alt="Animated welcome message"
-/>
-
-<h3>💻 Systems Engineering Student</h3>
+<!-- Name -->
+<h1>Fiorella Aragón</h1>
 
 <p>
-Learning to code, building projects,
-and figuring things out along the way.
+<i>Systems Engineering Student</i>
 </p>
 
 <br/>
 
+<!-- Profile badges -->
+
 <img
-src="https://img.shields.io/badge/Code-9163D6?style=for-the-badge&labelColor=292438"
-alt="Code"
+src="https://img.shields.io/badge/STUDENT-6D5A9C?style=for-the-badge"
+alt="Student"
 />
 
 <img
-src="https://img.shields.io/badge/Create-287F80?style=for-the-badge&labelColor=292438"
-alt="Create"
+src="https://img.shields.io/badge/SYSTEMS%20ENGINEERING-5D8AA8?style=for-the-badge"
+alt="Systems Engineering"
 />
 
 <img
-src="https://img.shields.io/badge/Learn-587FC4?style=for-the-badge&labelColor=292438"
-alt="Learn"
+src="https://img.shields.io/badge/CUC-69A6A6?style=for-the-badge"
+alt="CUC"
 />
 
-</div>
-
-
-<br/>
-
-<!-- ================= ABOUT ME ================= -->
-
-<div align="center">
-
 <img
-src="https://capsule-render.vercel.app/api?type=rect&color=503483&height=80&section=header&text=About%20Me&fontSize=34&fontColor=FFFFFF"
-width="100%"
-alt="About Me"
+src="https://img.shields.io/badge/MUSIC%20LOVER-8876AB?style=for-the-badge"
+alt="Music Lover"
 />
 
 </div>
 
 <br/>
 
-### 🌷 A little about me
+---
 
-Hi! I'm **Fiorella Aragón**, a Systems Engineering student at **Universidad de la Costa (CUC)**, in Colombia.
-
-I'm interested in software development and enjoy learning how things work, especially when I get to try them out in my own projects.
-
-Right now, I'm getting more comfortable with programming, Git, GitHub, and working on projects with other people.
-
-<br/>
-
-- 🎓 **University:** Universidad de la Costa (CUC).
-- 💻 **Currently learning:** JavaScript, TypeScript, Git, and software development.
-- 🎨 **Other interests:** Music, creativity, and finding new things to learn.
-
-<br/>
-
-### 🎶 Beyond the Code
-
-When I'm not studying or working on a project, you'll probably find me listening to music.
-
-Music is a big part of my life, and I also know how to play a few instruments.
-
-It's a nice way to take a break from the computer and spend time doing something different.
+## 💻 Tech
 
 <br/>
 
 <div align="center">
 
-<i>A little code, a little music, and a lot of curiosity. ♡</i>
-
-</div>
-
-
-<br/>
-
-<!-- ================= TECH STACK ================= -->
-
-<div align="center">
-
 <img
-src="https://capsule-render.vercel.app/api?type=rect&color=215D60&height=80&section=header&text=Tech%20Stack&fontSize=34&fontColor=FFFFFF"
-width="100%"
-alt="Tech Stack"
-/>
-
-<br/>
-
-<h3>🛠️ Languages & Technologies</h3>
-
-<p>
-The technologies I'm currently learning and working with.
-</p>
-
-<br/>
-
-<img
-src="https://skillicons.dev/icons?i=git,js,ts&theme=dark&perline=3"
-alt="Git, JavaScript and TypeScript"
-/>
-
-<br/>
-<br/>
-
-<h3>💻 Tools & Platforms</h3>
-
-<p>
-My everyday tools for coding and working on projects.
-</p>
-
-<br/>
-
-<img
-src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark&perline=3"
-alt="Git, GitHub and Visual Studio Code"
+src="https://skillicons.dev/icons?i=python,js,html,git,github,vscode&theme=dark"
+alt="Python, JavaScript, HTML, Git, GitHub and Visual Studio Code"
 />
 
 </div>
 
-
 <br/>
 
-<!-- ================= PROJECTS ================= -->
+---
+
+## 📊 GitHub Analytics
+
+<br/>
 
 <div align="center">
 
+<!-- GitHub Streak -->
+
 <img
-src="https://capsule-render.vercel.app/api?type=rect&color=503483&height=80&section=header&text=My%20Projects&fontSize=34&fontColor=FFFFFF"
-width="100%"
-alt="My Projects"
+src="https://streak-stats.demolab.com?user=aragonrfiorella-hash&theme=tokyonight&hide_border=true&background=00000000&ring=8F7BB8&fire=69A6A6&currStreakLabel=8F7BB8"
+width="520"
+alt="Fiorella GitHub streak"
 />
 
 <br/>
+<br/>
 
-<h3>📚 Software Best Practices</h3>
+<!-- Most Used Languages -->
 
-<p>
-One of the projects I've worked on as part of
-my Systems Engineering studies.
-</p>
+<img
+src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aragonrfiorella-hash&theme=tokyonight"
+width="390"
+alt="Most used languages"
+/>
 
-<p>
-In this repository, I've been practicing Git,
-GitHub, version control, and collaborative development.
-</p>
+</div>
 
 <br/>
 
-<a href="https://github.com/aragonfiorella-hash/BPDS">
+---
 
+<div align="center">
+
+<a href="https://github.com/aragonrfiorella-hash">
 <img
-src="https://img.shields.io/badge/Check_Out_BPDS-503483?style=for-the-badge&logo=github&logoColor=white"
-alt="BPDS Repository"
+src="https://img.shields.io/badge/@aragonrfiorella--hash-6D5A9C?style=for-the-badge&logo=github&logoColor=white"
+alt="@aragonrfiorella-hash"
 />
-
 </a>
 
 <br/>
 <br/>
 
-<a href="https://github.com/aragonfiorella-hash?tab=repositories">
-
-<img
-src="https://img.shields.io/badge/More_Projects-215D60?style=for-the-badge&logo=github&logoColor=white"
-alt="More Projects"
-/>
-
-</a>
-
-</div>
-
-
-<br/>
-
-
-<!-- ================= CURRENT FOCUS ================= -->
-
-<div align="center">
-
-<img
-src="https://capsule-render.vercel.app/api?type=rect&color=503483&height=80&section=header&text=Current%20Focus&fontSize=34&fontColor=FFFFFF"
-width="100%"
-alt="Current Focus"
-/>
-
-</div>
-
-<br/>
-
-### 🌱 What I'm working on
-
-At the moment, I'm focused on getting more practice with the things I'm learning at university.
-
-<br/>
-
-<table>
-<tr>
-<td align="center" width="55">
-💻
-</td>
-
-<td>
-<b>Programming</b>
-<br/>
-Practicing JavaScript and TypeScript.
-</td>
-</tr>
-
-<tr>
-<td align="center">
-🛠️
-</td>
-
-<td>
-<b>Software Best Practices</b>
-<br/>
-Learning to write cleaner and more organized code.
-</td>
-</tr>
-
-<tr>
-<td align="center">
-🌐
-</td>
-
-<td>
-<b>Git & GitHub</b>
-<br/>
-Getting more comfortable with branches,
-commits, and collaborative projects.
-</td>
-</tr>
-
-<tr>
-<td align="center">
-📚
-</td>
-
-<td>
-<b>University Projects</b>
-<br/>
-Putting what I learn in class into practice.
-</td>
-</tr>
-</table>
-
-
-<br/>
-
-<!-- ================= LET'S CONNECT ================= -->
-
-<div align="center">
-
-<img
-src="https://capsule-render.vercel.app/api?type=rect&color=215D60&height=80&section=header&text=Let's%20Connect&fontSize=34&fontColor=FFFFFF"
-width="100%"
-alt="Let's Connect"
-/>
-
-<br/>
-
-<h3>💌 Find me on GitHub</h3>
-
-<p>
-Feel free to check out my projects!
-</p>
-
-<br/>
-
-<a href="https://github.com/aragonfiorella-hash">
-
-<img
-src="https://img.shields.io/badge/Fiorella_Arag%C3%B3n-503483?style=for-the-badge&logo=github&logoColor=white"
-alt="Fiorella Aragón"
-/>
-
-</a>
-
-<br/>
-<br/>
-
-<a href="https://github.com/aragonfiorella-hash">
-
-<img
-src="https://img.shields.io/badge/@aragonfiorella--hash-215D60?style=for-the-badge&logo=github&logoColor=white"
-alt="GitHub username aragonfiorella-hash"
-/>
-
-</a>
-
-</div>
-
-
-<br/>
-
-<!-- ================= FOOTER ================= -->
-
-<div align="center">
-
-<br/>
-
-<h3>Thanks for stopping by! ✨</h3>
-
-<p>
-<i>See you around GitHub ♡</i>
-</p>
-
-<br/>
-
-<p>
-Made with 💜 by Fiorella Aragón
-</p>
-
-<br/>
-
-<img
-src="https://capsule-render.vercel.app/api?type=waving&color=0:503483,50:6D4BA8,100:215D60&height=110&section=footer"
-width="100%"
-alt="Decorative footer"
-/>
+<sub>
+🎓 Universidad de la Costa · 💻 Systems Engineering · 🎶 Music
+</sub>
 
 </div>
