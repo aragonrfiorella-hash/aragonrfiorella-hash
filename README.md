@@ -19,7 +19,11 @@ alt="Snoopy dancing"
 <h1>Fiorella Aragón</h1>
 
 <p>
-<i>Systems Engineering Student - 4th semester</i>
+<i>Systems Engineering Student - 4th Semester</i>
+</p>
+
+<p>
+<i>faragonr@cuc.edu.co</i>
 </p>
 
 <br/>
